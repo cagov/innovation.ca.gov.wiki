@@ -1,6 +1,6 @@
-| Tool | Publisher | Cost | Purpose |
+| Tool | Company | Cost | Purpose |
 |---|---|---|---|
-| Visual Studio | MicroSoft | Free |   |
-| GitHub | MicroSoft | Free for Open Source repositories |   |
-| npm | MicroSoft | Free |   |
-| Pantheon | MicroSoft | $50/month | WordPress Host |
+| Visual Studio | MicroSoft | Free | Code editor |
+| GitHub | MicroSoft | Free for Open Source repositories | Code version control/Build pipelines |
+| npm | MicroSoft | Free | Open source code package registry |
+| Pantheon | Pantheon, Inc. | $50/month | Managed WebOps platform (WordPress Host, backup) |
