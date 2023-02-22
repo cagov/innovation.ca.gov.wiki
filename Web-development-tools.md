@@ -19,6 +19,6 @@ Installing and managing open source code packages is a routine process developer
 The ODI team's web services depend on several open source npm packages. We use the following tools and processes to maintain the codebase:
 - We use the package-lock file provided by default in recent versions of npm to lock dependency versions to a code release
 - We enable dependabot on our github repositories so that we are notified automatically of any security vulnerabilities that have been discovered and patched. 
-- The npm audit command is also available to be run manually or automatically to pinpoint any vulnerabilities.
+- The npm audit command is run manually to pinpoint any vulnerabilities.
 - npm now owned by Github which is owned by Microsoft proactively monitors packages for security vulnerabilities and will remove package versions from the library if major security compromises are uncovered.
 - The CodeQl tool available from github is also a helpful code auditing tool we've integrated into some of our repositories. This reviews code that is part of a repository including all code written by the team and any open source package dependency. It will flag possible security vulnerabilities that could cause problems in production environments. The github repository CodeQl audits can be run as git actions.
