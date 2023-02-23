@@ -8,7 +8,11 @@ The following is a list of basic development tools all engineers at ODI use dail
 | Pantheon | Pantheon, Inc. | $50/month | Managed WordPress host |
 | AWS | Amazon | Cost based on usage | Cloud platform |
 
+## OS permissions
+
 We use these on a mac but they can be accessed from any OS. Developers need the ability to change permissions on directories and perform command line operations with sudo permissions so that you can run ```npm install``` and git operations.
+
+## Open source
 
 Writing code always involves risk. Choosing to depend on heavily used open source tools mitigates because the code is available for inspection and many organizations have reviewed it to make sure it meets their security requirements.
 
@@ -22,3 +26,11 @@ The ODI team's web services depend on several open source npm packages. We use t
 - The npm audit command is run manually to pinpoint any vulnerabilities.
 - npm now owned by Github which is owned by Microsoft proactively monitors packages for security vulnerabilities and will remove package versions from the library if major security compromises are uncovered.
 - The CodeQl tool available from github is also a helpful code auditing tool we've integrated into some of our repositories. This reviews code that is part of a repository including all code written by the team and any open source package dependency. It will flag possible security vulnerabilities that could cause problems in production environments. The github repository CodeQl audits can be run as git actions.
+
+## CMS
+
+We use WordPress headlessly for several sites including https://covid19.ca.gov, https://cannabis.ca.gov, https://drought.ca.gov, https://innovation.ca.gov.
+
+We also sometimes use markdown directly on github for really simple content management. We do this on https://designsystem.webstandards.ca.gov/
+
+We are continually experimenting with different CMS tools. There are many options that are flexible enough to allow us to leverage the same decoupled patterns so we have full control over all the code delivered to site visitors on the frontend.
