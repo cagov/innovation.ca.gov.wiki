@@ -12,7 +12,7 @@ The following is a list of basic development tools all engineers at ODI use dail
 
 We use these on a mac but they can be accessed from any OS. Developers need the ability to change permissions on directories and perform command line operations with sudo permissions so that you can run ```npm install``` and git operations.
 
-## Open source
+## Open source security
 
 Writing code always involves risk. Choosing to depend on heavily used open source tools mitigates because the code is available for inspection and many organizations have reviewed it to make sure it meets their security requirements.
 
