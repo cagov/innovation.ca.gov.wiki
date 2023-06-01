@@ -1,12 +1,18 @@
 The project page design has several neat layout elements that are created by CSS. These CSS classes can be added to content elements in WordPress to ship the design. We haven't yet created any new WordPress theme or new Custom Gutenberg blocks so the recommended authoring flow for new project pages is:
-- create the new page in WordPress
+- Create the new page in WordPress
 - Add all the content
 - Add the CSS classes for desired elements as described below
 - Add the "do-not-crawl" tag to the page
 - Publish without yet linking to the new page from anywhere
-- Review the published post at its unlinked production url to validate all the design elements came out ok
+- Review the published post at its unlinked production URL to validate all the design elements came out OK
 
-## Available design elements:
+## To create a group
+- Put the cursor in one item in wordpress
+- Hold down the shift key and click on another element
+- Repeat that step to select all desired elements
+- Click on the kebab in the overlay menu and select group
+
+## Available design elements
 
 ### Pull quote
 
