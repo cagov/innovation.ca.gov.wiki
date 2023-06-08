@@ -46,3 +46,12 @@ This one is not super flexible yet and will need more engineering work if too mu
 - Each list heading is a paragraph element with the CSS class _project-page-summary-section-title_ This allows for the desired styling without  automated accessibility violations due to out of order page headers
 - Each list and its associated heading are added to a group with no additional CSS class
 - All list groups are added to a single group with the CSS class _project-page-summary-list_
+
+## Linking to a new DIF project
+
+There is a class available to add the red corner banner to an image:
+
+<img width="517" alt="Screenshot 2023-06-08 at 3 46 38 PM" src="https://github.com/cagov/innovation.ca.gov/assets/353360/66ba8175-dfc3-47d9-88b5-af198465d9f5">
+
+Adding the class ```dif-project``` to the figure element will apply the CSS rules to display that red DIF banner to an image.
+
