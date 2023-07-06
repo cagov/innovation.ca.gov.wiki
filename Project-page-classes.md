@@ -45,6 +45,7 @@ This one is not super flexible yet and will need more engineering work if too mu
 - Each bulleted list is a list element with no additional CSS class
 - Each list heading is a paragraph element with the CSS class `project-page-summary-section-title` This allows for the desired styling without  automated accessibility violations due to out of order page headers
 - Each list and its associated heading are added to a group with no additional CSS class
+- Create one group for each column. This group does not have a CSS class
 - All list groups are added to a single group with the CSS class `project-page-summary-list`
 
 ## Linking to a new DIF project
