@@ -35,7 +35,7 @@ A set of elements can be added to a group and the CSS class `project-spotlight` 
 
 This one is not super flexible yet and will need more engineering work if too much text is desired inside the circle or if want more than 2 or 3 circles.
 
-- Each circle should be an element with the CSS class `cagov-project-bubble-point`
+- Each circle should be a div (not a p) with the CSS class `cagov-project-bubble-point`
 - All circles should be added to a group with the CSS class `cagov-project-bubble-points`
 
 ### Summary bullets
